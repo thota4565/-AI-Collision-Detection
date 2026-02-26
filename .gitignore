@@ -1,0 +1,9 @@
+collision_env/
+dataset/
+output_videos/
+*.pt
+*.avi
+*.mp4
+__pycache__/
+*.pyc
+.env
